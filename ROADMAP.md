@@ -64,15 +64,20 @@ Done since the last plan: `ADS_ENABLED` and `NAME_DAYS_ENABLED` settings
    index policy for partial pages.
 3. **M3 - Launch UX and legal basics (P0):** RP-005 partial notice and
    loading/empty/error states; RP-021 viewport verification; RP-007 legal
-   pages; RP-008 third-party request audit; RP-022 go/no-go checklist.
+   pages (needs RP-029 publisher identity from the owner); RP-008 third-party
+   request audit; RP-022 go/no-go checklist (includes RP-029).
 4. **M4 - Consent and ads (P1, after M3 and RP-010):** RP-010 consent decision
    and CMP choice; RP-011, RP-012 consent UI and integration; RP-013, RP-014
-   AdSense, `ads.txt`, consent-state and CLS verification.
-5. **M5 - Measure and expand (P2):** RP-028 Search Console, then RP-017
-   traffic and indexing review before any expansion (RP-018 stays deferred).
+   AdSense, `ads.txt`, consent-state and CLS verification; RP-028 Search Console
+   submission once live (after RP-022 go-live).
+5. **M5 - Measure and expand (P2):** RP-017 traffic and indexing review (after
+   RP-028) before any expansion (RP-018 stays deferred).
 
 Dependency order: RP-001 -> RP-006 -> RP-008; RP-002 -> RP-003, RP-004, RP-005;
-RP-010 -> RP-011 -> RP-012 -> RP-014.
+RP-005 -> RP-021; RP-029 -> RP-007 -> RP-015, RP-023 -> RP-013 -> RP-014;
+RP-010 -> RP-011 -> RP-012 -> RP-014; RP-004 + RP-022 -> RP-028 -> RP-017 ->
+RP-018. RP-022 waits on the whole launch gate (RP-001 to RP-008, RP-019,
+RP-021, RP-029).
 
 ## Auto-managed updates
 

@@ -29,7 +29,7 @@ RP-001 -> RP-006 -> RP-008. RP-007 -> RP-023 -> RP-013. RP-010 -> RP-011 -> RP-0
 
 ## Unresolved concerns
 - CMP vendor and cost, and whether non-consented visitors get contextual ads or no ads (RP-010).
-- AdSense account ownership and publisher identity (RP-007).
+- AdSense account ownership and publisher identity (RP-029).
 - Slots are `hidden` until consent, which could cause layout shift. RP-014 must measure this.
 - The policy and the code differ on non-consented behavior.
 

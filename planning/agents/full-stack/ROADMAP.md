@@ -14,14 +14,16 @@ the shared plan.
 - Implement SEO policies in code: JSON-LD label and parity test (RP-003),
   noindex and sitemap exclusion (RP-004), UX states and ad-free DOM (RP-005).
 - Add a production-mode ad-free boot smoke job (RP-006).
-- Support Legal: template text (RP-007) and third-party request test (RP-008).
+- Support Legal: template text (RP-007, after RP-029) and the RP-008 audit using the RP-006 helper.
 - Record data source and verification date next to the data (RP-019, with PM).
+- Fix layout defects from the viewport pass (RP-021).
 
 ## Step 2 - Consent and monetization readiness
 
 - Integrate the chosen CMP and persist consent (RP-012), after RP-010 and RP-011.
 - Add the publisher-ID/`ads.txt` check with Ad Ops (RP-013).
-- Minimise stored metrics data with Legal (RP-025).
+- Minimise stored metrics data as Legal decides (RP-025).
+- Post-deploy sitemap check after go-live (RP-028).
 
 ## Step 3 - Measure and expand
 

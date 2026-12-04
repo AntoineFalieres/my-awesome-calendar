@@ -20,7 +20,7 @@ P1: RP-010, RP-012 review, RP-024, RP-025. P2: RP-026.
 Added RP-024, RP-025, RP-026 and the RP-010 and RP-012 amendments.
 
 ## Dependencies
-Owner input on publisher identity and the CMP vendor/cost. RP-008 depends on RP-006.
+Owner input on publisher identity (RP-029) and the CMP vendor/cost. RP-008 depends on RP-006.
 
 ## Evidence
 `app.py:30`, `:284`, `:739`; `site.js` (consent default denied, TCF); the
