@@ -31,3 +31,15 @@ Single HTML-assertion helper for RP-006 and RP-008? `/france` as a 301 to the cu
 
 ## Approval Signal
 Conditional approval. The planning is sound. Recommend fixing items 1-3, 6 and 7 before merge. Items 4, 5 and 8-10 can go in the same commit. Nits are optional.
+
+## Re-check after fix round (commit 2fc3dff)
+Items 1-10 and nits 11-17 are resolved. IDs RP-001..RP-029 are unique, with no cycles and no broken links.
+
+Remaining, non-blocking (left for the user to decide; one fix round only):
+- Medium: RP-029 says the publisher identity must not go in a public commit without owner consent, while RP-007 puts the Legal text into committed templates. Record the owner's consent, or inject the values by config.
+- Low: `pm.md` still says "Publisher identity (RP-007)"; use RP-029.
+- Low: `code-quality.md` says to revisit the metrics code at RP-014; use RP-025.
+- Low: the summary says RP-010 gates RP-013, but the shared plan has RP-013 depending only on RP-023.
+- Low: RP-004 `/france` has no fallback when no year is complete; the UX plan's contrast record should say RP-021.
+
+Approval Signal: Approved.
