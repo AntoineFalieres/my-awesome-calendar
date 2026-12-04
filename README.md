@@ -209,6 +209,25 @@ Manual trigger is available via GitHub Actions workflow:
 
 - `Roadmap/TODO/Changelog Auto Update`
 
+### Agent planning council
+
+An on-demand council sets priorities and per-agent plans. Run the
+`product.roadmap-council` agent (prompt `.github/prompts/product/product.roadmap-council.prompt.md`),
+which follows `.github/skills/project/roadmap-planning/SKILL.md`.
+
+1. PM, SEO, UX/UI, Full-Stack, Code Quality Challenger, Ad Ops and Legal each
+   propose priorities, then respond to one discussion round.
+2. The shared `ROADMAP.md` / `TODO.md` are updated (manual sections only; the
+   auto-managed blocks above stay untouched), then each agent derives its own
+   plan in `planning/agents/<role>/`.
+3. Each run saves one Markdown report per agent (`pm.md`, `seo.md`, `ux-ui.md`,
+   `full-stack.md`, `code-quality.md`, `ad-ops.md`, `legal.md`) plus `summary.md`
+   in `reports/roadmap-planning/<run-id>/`. Earlier runs are never edited.
+4. The Full-Stack engineer opens a planning-only PR against `dev`; the Code
+   Quality Challenger reviews it (`code-quality-pr-review.md`). Merging stays manual.
+
+Unresolved priority disputes are escalated rather than decided by the coordinator.
+
 ## 🗃️ Project Structure
 
 ```

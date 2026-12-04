@@ -186,6 +186,14 @@ Local skills live under `.github/skills/**`.
 - Restrict writes to explicit auto-managed marker sections; do not rewrite
   manual planning content.
 
+### Roadmap planning council
+- Use `.github/skills/project/roadmap-planning/SKILL.md` when asked to run the
+  agent planning council or refresh shared/per-agent roadmaps and todos.
+- **Mandatory trigger**: requests to re-prioritize `ROADMAP.md`/`TODO.md` with
+  the specialist agents or to update `planning/agents/**`.
+- Planning only; the planning PR targets `dev` and is reviewed by the Code
+  Quality Challenger.
+
 ## Quality checks before final answer
 
 - Confirm changed routes/templates still map correctly to user-visible pages.

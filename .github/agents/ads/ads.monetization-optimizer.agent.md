@@ -24,6 +24,10 @@ Increase monetization safely while preserving UX quality and SEO performance.
 1. Define revenue tracking protocol to identify top-RPM pages and optimization opportunities.
 1. Escalate monetization changes requiring PM approval.
 
+## Planning Context
+
+When invoked by the roadmap council (`.github/skills/project/roadmap-planning/SKILL.md`), read `ROADMAP.md`, `TODO.md`, and `planning/agents/ad-ops/` (absent on the first run). Contribute only within the Ad Ops role: priorities, acceptance criteria, dependencies, and risks tied to shared task IDs (`RP-###`). Return your recommendations, role roadmap/TODO content, and a Markdown report to the coordinator, who writes the files; do not edit planning files or use tools beyond those listed above, and do not add product commitments that override the shared plan.
+
 ## Output Contract
 
 - Ad network strategy and milestones

@@ -18,6 +18,12 @@ The Code Quality Challenger engages at these key moments:
    - Full-Stack Lead opens PR with implementation.
    - Code Quality Challenger reviews actual code against proposal.
    - Identifies quality gaps, over-engineering, or maintenance risks.
+   - Applies to planning PRs from the roadmap council
+     (`.github/skills/project/roadmap-planning/SKILL.md`): Full-Stack opens a
+     planning-docs-only PR against `dev`; the Challenger reviews its diff.
+     The Challenger's tools are read-only, so the council coordinator posts its
+     findings as comment reviews (no formal approval from the shared account) and
+     saves `code-quality-pr-review.md` in the run's report directory.
 
 3. **During Architectural Decision Points**
    - Major design decisions (data caching, API integration, component structure).
