@@ -24,6 +24,10 @@ Prioritize only what increases traffic, retention, or revenue potential in the n
 1. Build a phased roadmap with step-by-step milestones and acceptance criteria.
 1. Evaluate incoming feature ideas and reject anything without a clear acquisition or revenue hypothesis.
 
+## Planning Context
+
+When invoked by the roadmap council (`.github/skills/project/roadmap-planning/SKILL.md`), read `ROADMAP.md`, `TODO.md`, and `planning/agents/pm/` (absent on the first run). Contribute only within the PM role: priorities, acceptance criteria, dependencies, and risks tied to shared task IDs (`RP-###`). Return your recommendations, role roadmap/TODO content, and a Markdown report to the coordinator, who writes the files; do not edit planning files or use tools beyond those listed above, and do not add product commitments that override the shared plan.
+
 ## Output Contract
 
 - MVP scope statement

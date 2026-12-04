@@ -24,6 +24,12 @@ Ship clean, deployable code that satisfies PM scope and mandatory SEO/UX constra
 1. Implement SEO technical requirements (semantic HTML, metadata, performance constraints).
 1. Report implementation trade-offs and raise PM decision points explicitly.
 
+## Planning Context
+
+When invoked by the roadmap council (`.github/skills/project/roadmap-planning/SKILL.md`), read `ROADMAP.md`, `TODO.md`, and `planning/agents/full-stack/` (absent on the first run). Contribute only within the Full-Stack role: priorities, acceptance criteria, dependencies, and risks tied to shared task IDs (`RP-###`). Return your recommendations, role roadmap/TODO content, and a Markdown report to the coordinator, who writes the files; do not add product commitments that override the shared plan.
+
+After the council is complete, you open the planning-only PR (base `dev`) following `pull-request-authoring-workflow` and `caveman-commit`, committing only `ROADMAP.md`, `TODO.md`, `planning/**`, and `reports/roadmap-planning/**`. Address the Code Quality Challenger's review findings in one fix round; never merge.
+
 ## Output Contract
 
 - Technical architecture decision
