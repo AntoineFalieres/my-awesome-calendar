@@ -49,17 +49,35 @@
 
 ## Next
 
-- Full-Stack: add an `ADS_ENABLED` setting (default off) to remove the ad/CMP
-  configuration blocker for an ad-free production deployment and verify ads and
-  optional measurement remain disabled
-- Full-Stack: resolve PR #24 conflicts and add CI before launch merges
-- PM + Full-Stack: verify current/next-year data coverage and public launch
-  criteria; mark 2027 as partial until verified, and disable saint-name views
-  for launch
-- SEO: fix school-holiday JSON-LD labels, keep empty or partial pages out of
-  the index, and test JSON-LD against rendered data
-- UX/UI + Full-Stack + Ad Ops: complete and verify consent and production ad gates
-- PM + SEO: evaluate landing-page expansion using observed traffic and indexing
+Shared plan from the roadmap council (run 2026-12-04-f03b985d). Task details,
+owners and acceptance criteria live in [TODO.md](TODO.md); role plans are in
+[`planning/agents/`](planning/agents/); see the
+[summary](reports/roadmap-planning/2026-12-04-f03b985d-d3ea-465c-8724-d832c6279372/summary.md).
+
+Done since the last plan: `ADS_ENABLED` and `NAME_DAYS_ENABLED` settings
+(default off, tested); PR #24 merged.
+
+1. **M1 - Launch safety net (P0):** RP-001 CI runs unit tests; RP-006 ad-free
+   production smoke test.
+2. **M2 - Data truth (P0):** RP-019 verify dates against official sources;
+   RP-002 partial-year flag; RP-003 JSON-LD label fix and parity test; RP-004
+   index policy for partial pages.
+3. **M3 - Launch UX and legal basics (P0):** RP-005 partial notice and
+   loading/empty/error states; RP-021 viewport verification; RP-007 legal
+   pages (needs RP-029 publisher identity from the owner); RP-008 third-party
+   request audit; RP-022 go/no-go checklist (includes RP-029).
+4. **M4 - Consent and ads (P1, after M3 and RP-010):** RP-010 consent decision
+   and CMP choice; RP-011, RP-012 consent UI and integration; RP-013, RP-014
+   AdSense, `ads.txt`, consent-state and CLS verification; RP-028 Search Console
+   submission once live (after RP-022 go-live).
+5. **M5 - Measure and expand (P2):** RP-017 traffic and indexing review (after
+   RP-028) before any expansion (RP-018 stays deferred).
+
+Dependency order: RP-001 -> RP-006 -> RP-008; RP-002 -> RP-003, RP-004, RP-005;
+RP-005 -> RP-021; RP-029 -> RP-007 -> RP-015, RP-023 -> RP-013 -> RP-014;
+RP-010 -> RP-011 -> RP-012 -> RP-014; RP-004 + RP-022 -> RP-028 -> RP-017 ->
+RP-018. RP-022 waits on the whole launch gate (RP-001 to RP-008, RP-019,
+RP-021, RP-029).
 
 ## Auto-managed updates
 
